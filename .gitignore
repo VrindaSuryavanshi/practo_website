@@ -1,0 +1,17 @@
+# Node.js
+node_modules/
+.next/
+dist/
+.env
+
+# VS Code
+.vscode/
+.history/
+
+# Logs
+logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
